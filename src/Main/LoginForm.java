@@ -96,7 +96,7 @@ public class LoginForm extends javax.swing.JFrame {
         jPanel1.add(jButton_LoginForm, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 280, 190, 30));
 
         jLabel3_Register.setBackground(new java.awt.Color(255, 255, 255));
-        jLabel3_Register.setForeground(new java.awt.Color(204, 255, 204));
+        jLabel3_Register.setForeground(new java.awt.Color(0, 255, 204));
         jLabel3_Register.setText("Don't have account yet? Sign Up");
         jLabel3_Register.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jLabel3_Register.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -127,6 +127,7 @@ public class LoginForm extends javax.swing.JFrame {
         jLabel3.setText("Login");
         jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 50, 140, 70));
 
+        labelForgotPassword.setBackground(new java.awt.Color(0, 204, 204));
         labelForgotPassword.setForeground(new java.awt.Color(255, 255, 255));
         labelForgotPassword.setText("Forgot Password?");
         labelForgotPassword.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -229,9 +230,6 @@ public class LoginForm extends javax.swing.JFrame {
 
     new AdminDashboard().setVisible(true);
 
-} else if (Session.type.equalsIgnoreCase("STAFF")) {
-
-    new StaffDashboard().setVisible(true);
 
 } else if (Session.type.equalsIgnoreCase("CUSTOMER")) {
 

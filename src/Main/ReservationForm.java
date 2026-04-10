@@ -138,7 +138,8 @@ jTextFielddownpayment.getDocument().addDocumentListener(new javax.swing.event.Do
             }
         });
 
-        jPanel1.setBackground(new java.awt.Color(204, 204, 204));
+        jPanel1.setBackground(new java.awt.Color(0, 102, 102));
+        jPanel1.setForeground(new java.awt.Color(255, 255, 255));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jButtonReserve.setBackground(new java.awt.Color(0, 204, 204));
@@ -149,15 +150,17 @@ jTextFielddownpayment.getDocument().addDocumentListener(new javax.swing.event.Do
                 jButtonReserveActionPerformed(evt);
             }
         });
-        jPanel1.add(jButtonReserve, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 630, 190, -1));
+        jPanel1.add(jButtonReserve, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 620, 190, -1));
 
         jLabel1.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(255, 255, 255));
         jLabel1.setText("Event Type:");
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 460, -1, 20));
+        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 440, -1, 20));
 
         jLabel2.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
         jLabel2.setText("Special Request:");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 460, -1, -1));
+        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 510, -1, -1));
 
         jTextFieldpackage_name.setEnabled(false);
         jTextFieldpackage_name.addActionListener(new java.awt.event.ActionListener() {
@@ -165,106 +168,122 @@ jTextFielddownpayment.getDocument().addDocumentListener(new javax.swing.event.Do
                 jTextFieldpackage_nameActionPerformed(evt);
             }
         });
-        jPanel1.add(jTextFieldpackage_name, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 110, 190, 30));
+        jPanel1.add(jTextFieldpackage_name, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 90, 190, 30));
 
         jLabel3.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel3.setForeground(new java.awt.Color(255, 255, 255));
         jLabel3.setText("Description:");
-        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 240, -1, -1));
+        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 240, -1, -1));
 
         jTextFieldprice.setEnabled(false);
-        jPanel1.add(jTextFieldprice, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 170, 190, 30));
+        jPanel1.add(jTextFieldprice, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 150, 190, 30));
 
         jLabel4.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(255, 255, 255));
         jLabel4.setText("Package Name:");
-        jPanel1.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 110, -1, -1));
+        jPanel1.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 90, -1, -1));
 
         jTextAreadescription.setColumns(20);
         jTextAreadescription.setRows(5);
         jTextAreadescription.setEnabled(false);
         jScrollPane1.setViewportView(jTextAreadescription);
 
-        jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 230, 190, 110));
+        jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 210, 190, 110));
 
         jLabel5.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel5.setForeground(new java.awt.Color(255, 255, 255));
         jLabel5.setText("Price:");
-        jPanel1.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 170, -1, 20));
-        jPanel1.add(jTextFieldvenue, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 170, 180, 30));
+        jPanel1.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 160, -1, 20));
+        jPanel1.add(jTextFieldvenue, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 640, 190, 30));
 
         jLabel6.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel6.setForeground(new java.awt.Color(255, 255, 255));
         jLabel6.setText("Additional Guests:");
-        jPanel1.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 100, -1, -1));
+        jPanel1.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 90, -1, -1));
 
         jComboBoxEventType.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Wedding", "Fiesta", "Birthday", "Corporate", " " }));
-        jPanel1.add(jComboBoxEventType, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 450, 190, 30));
+        jPanel1.add(jComboBoxEventType, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 440, 190, 30));
 
         jLabel7.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel7.setForeground(new java.awt.Color(255, 255, 255));
         jLabel7.setText("Event Time:");
-        jPanel1.add(jLabel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 540, -1, 20));
+        jPanel1.add(jLabel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 520, -1, 20));
 
         jLabel8.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel8.setForeground(new java.awt.Color(255, 255, 255));
         jLabel8.setText("Event Date:");
-        jPanel1.add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 610, -1, 20));
+        jPanel1.add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 590, -1, 20));
 
+        jLabel9.setBackground(new java.awt.Color(255, 255, 255));
         jLabel9.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel9.setForeground(new java.awt.Color(255, 255, 255));
         jLabel9.setText("Venue:");
-        jPanel1.add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 170, -1, -1));
+        jPanel1.add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 640, -1, -1));
 
         jTextAreaRequest.setColumns(20);
         jTextAreaRequest.setRows(5);
         jScrollPane2.setViewportView(jTextAreaRequest);
 
-        jPanel1.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 450, 190, 150));
-        jPanel1.add(jDateChooser, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 600, 190, 30));
-        jPanel1.add(jTextFieldphone, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 230, 180, 30));
+        jPanel1.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 490, 190, 100));
+        jPanel1.add(jDateChooser, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 580, 190, 30));
+        jPanel1.add(jTextFieldphone, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 150, 180, 30));
 
         jLabel11.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel11.setForeground(new java.awt.Color(255, 255, 255));
         jLabel11.setText("Phone Number:");
-        jPanel1.add(jLabel11, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 240, -1, -1));
+        jPanel1.add(jLabel11, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 160, -1, -1));
 
         jLabel12.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel12.setForeground(new java.awt.Color(255, 255, 255));
         jLabel12.setText("DownPayment:");
-        jPanel1.add(jLabel12, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 310, -1, -1));
+        jPanel1.add(jLabel12, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 230, -1, -1));
 
         jComboBoxpayment_method.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pay Maya", "Gcash", " " }));
-        jPanel1.add(jComboBoxpayment_method, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 390, 180, 40));
+        jPanel1.add(jComboBoxpayment_method, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 420, 190, 40));
 
         jLabel13.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel13.setForeground(new java.awt.Color(255, 255, 255));
         jLabel13.setText("Payment Method:");
-        jPanel1.add(jLabel13, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 400, -1, -1));
+        jPanel1.add(jLabel13, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 430, -1, -1));
 
         jSpinnerTime.setModel(new javax.swing.SpinnerDateModel(new java.util.Date(), new java.util.Date(), new java.util.Date(), java.util.Calendar.AM_PM));
-        jPanel1.add(jSpinnerTime, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 520, 190, 40));
+        jPanel1.add(jSpinnerTime, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 510, 190, 40));
 
         jLabel14.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel14.setForeground(new java.awt.Color(255, 255, 255));
         jLabel14.setText("Pax:");
-        jPanel1.add(jLabel14, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 380, -1, -1));
+        jPanel1.add(jLabel14, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 370, -1, -1));
 
         jTextFieldpax.setEnabled(false);
-        jPanel1.add(jTextFieldpax, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 370, 190, 40));
+        jPanel1.add(jTextFieldpax, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 360, 190, 40));
 
+        jPanel2.setBackground(new java.awt.Color(0, 153, 153));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel10.setFont(new java.awt.Font("Tahoma", 0, 36)); // NOI18N
+        jLabel10.setForeground(new java.awt.Color(255, 255, 255));
         jLabel10.setText("Reservation Form ");
         jPanel2.add(jLabel10, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 10, -1, -1));
 
-        jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 810, 70));
-        jPanel1.add(jTextFielddownpayment, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 310, 170, -1));
+        jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 810, 60));
+        jPanel1.add(jTextFielddownpayment, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 230, 180, 30));
 
         jTextFieldbalance.setEnabled(false);
-        jPanel1.add(jTextFieldbalance, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 360, 170, -1));
+        jPanel1.add(jTextFieldbalance, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 360, 190, 30));
 
         jLabel15.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel15.setForeground(new java.awt.Color(255, 255, 255));
         jLabel15.setText("Balance:");
-        jPanel1.add(jLabel15, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 360, -1, -1));
+        jPanel1.add(jLabel15, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 370, -1, -1));
 
         jLabel16.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel16.setForeground(new java.awt.Color(255, 255, 255));
         jLabel16.setText("Total price:");
-        jPanel1.add(jLabel16, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 340, -1, -1));
+        jPanel1.add(jLabel16, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 290, -1, -1));
 
         jTextFieldtotalprice.setEnabled(false);
-        jPanel1.add(jTextFieldtotalprice, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 340, 160, -1));
-        jPanel1.add(jSpinnerGuests, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 100, 180, 30));
+        jPanel1.add(jTextFieldtotalprice, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 290, 180, 30));
+        jPanel1.add(jSpinnerGuests, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 90, 180, 30));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -274,7 +293,7 @@ jTextFielddownpayment.getDocument().addDocumentListener(new javax.swing.event.Do
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, 753, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 713, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
 
         pack();
@@ -498,7 +517,7 @@ private void computeTotalPrice() {
             if (rs.next()) reservationId = rs.getInt(1);
 
             // 6️⃣ Save transaction
-            String transSql = "INSERT INTO tbl_transactions (r_id, amount, payment_method, status) VALUES (?, ?, ?, ?)";
+            String transSql = "INSERT INTO tbl_payments (r_id, amount_paid, payment_method, payment_status) VALUES (?, ?, ?, ?)";
             PreparedStatement pst2 = conn.prepareStatement(transSql);
             pst2.setInt(1, reservationId);
             pst2.setDouble(2, downpayment);

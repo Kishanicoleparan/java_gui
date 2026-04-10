@@ -48,7 +48,7 @@ public class RegisterForm extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(51, 51, 51));
+        jPanel1.setBackground(new java.awt.Color(0, 102, 102));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel2.setFont(new java.awt.Font("Tahoma", 0, 48)); // NOI18N
@@ -77,7 +77,7 @@ public class RegisterForm extends javax.swing.JFrame {
         });
         jPanel1.add(Register, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 330, 200, 30));
 
-        jLabel_Register.setForeground(new java.awt.Color(0, 153, 153));
+        jLabel_Register.setForeground(new java.awt.Color(0, 255, 204));
         jLabel_Register.setText("Already have an account?Login!");
         jLabel_Register.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jLabel_Register.addMouseListener(new java.awt.event.MouseAdapter() {

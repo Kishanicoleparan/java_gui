@@ -193,6 +193,7 @@ private void cancelReservation() {
         jButtondashboard = new javax.swing.JButton();
         profile = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
+        jButton1security = new javax.swing.JButton();
         jScrollPane1 = new javax.swing.JScrollPane();
         tableReservations = new javax.swing.JTable();
         jButtoncancelreservation = new javax.swing.JButton();
@@ -204,7 +205,7 @@ private void cancelReservation() {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel1.setBackground(new java.awt.Color(102, 102, 102));
+        jPanel1.setBackground(new java.awt.Color(0, 102, 102));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jpanel.setBackground(new java.awt.Color(0, 0, 0));
@@ -215,7 +216,7 @@ private void cancelReservation() {
         });
         jpanel.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        Packages.setBackground(new java.awt.Color(0, 153, 153));
+        Packages.setBackground(new java.awt.Color(0, 204, 204));
         Packages.setText("Packages");
         Packages.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -229,7 +230,7 @@ private void cancelReservation() {
         });
         jpanel.add(Packages, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 260, 140, -1));
 
-        Reservations.setBackground(new java.awt.Color(0, 153, 153));
+        Reservations.setBackground(new java.awt.Color(0, 204, 204));
         Reservations.setText("Reservations");
         Reservations.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -238,16 +239,16 @@ private void cancelReservation() {
         });
         jpanel.add(Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 310, 140, -1));
 
-        Logout.setBackground(new java.awt.Color(0, 153, 153));
+        Logout.setBackground(new java.awt.Color(0, 204, 204));
         Logout.setText("Logout");
         Logout.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 LogoutActionPerformed(evt);
             }
         });
-        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 410, 140, -1));
+        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 440, 140, -1));
 
-        jButtondashboard.setBackground(new java.awt.Color(0, 153, 153));
+        jButtondashboard.setBackground(new java.awt.Color(0, 204, 204));
         jButtondashboard.setText("Dashboard");
         jButtondashboard.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -256,7 +257,7 @@ private void cancelReservation() {
         });
         jpanel.add(jButtondashboard, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 210, 140, -1));
 
-        profile.setBackground(new java.awt.Color(0, 153, 153));
+        profile.setBackground(new java.awt.Color(0, 204, 204));
         profile.setText("Profile");
         profile.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -269,6 +270,15 @@ private void cancelReservation() {
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/redefined.png"))); // NOI18N
         jLabel2.setOpaque(true);
         jpanel.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 10, -1, 150));
+
+        jButton1security.setBackground(new java.awt.Color(0, 204, 204));
+        jButton1security.setText("Security");
+        jButton1security.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1securityActionPerformed(evt);
+            }
+        });
+        jpanel.add(jButton1security, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 400, 140, -1));
 
         jPanel1.add(jpanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 230, 490));
 
@@ -284,7 +294,7 @@ private void cancelReservation() {
 
         jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 100, 850, 370));
 
-        jButtoncancelreservation.setBackground(new java.awt.Color(0, 153, 153));
+        jButtoncancelreservation.setBackground(new java.awt.Color(0, 204, 204));
         jButtoncancelreservation.setText("Cancel Reservation");
         jButtoncancelreservation.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -300,7 +310,7 @@ private void cancelReservation() {
         });
         jPanel1.add(jTextFieldsearchbar, new org.netbeans.lib.awtextra.AbsoluteConstraints(870, 20, 150, -1));
 
-        jButtonsearch.setBackground(new java.awt.Color(0, 153, 153));
+        jButtonsearch.setBackground(new java.awt.Color(0, 204, 204));
         jButtonsearch.setText("Search");
         jButtonsearch.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -309,7 +319,7 @@ private void cancelReservation() {
         });
         jPanel1.add(jButtonsearch, new org.netbeans.lib.awtextra.AbsoluteConstraints(1030, 20, -1, -1));
 
-        jButtonrefresh.setBackground(new java.awt.Color(0, 153, 153));
+        jButtonrefresh.setBackground(new java.awt.Color(0, 204, 204));
         jButtonrefresh.setText("Refresh");
         jButtonrefresh.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -481,6 +491,15 @@ private void cancelReservation() {
 });
     }//GEN-LAST:event_showReceiptActionPerformed
 
+    private void jButton1securityActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1securityActionPerformed
+        // Open Security Settings with Password Change
+        SecuritySettings security = new SecuritySettings();
+        security.setVisible(true);
+        security.pack();
+        security.setLocationRelativeTo(null);
+        // Don't dispose current dashboard - keep it open
+    }//GEN-LAST:event_jButton1securityActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -522,6 +541,7 @@ private void cancelReservation() {
     private javax.swing.JButton Packages;
     private javax.swing.JButton Reservations;
     private javax.swing.JButton jButton1;
+    private javax.swing.JButton jButton1security;
     private javax.swing.JButton jButtoncancelreservation;
     private javax.swing.JButton jButtondashboard;
     private javax.swing.JButton jButtonrefresh;

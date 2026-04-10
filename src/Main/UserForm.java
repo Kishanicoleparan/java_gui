@@ -30,6 +30,7 @@ private String originalEmail;
 private String originalPassword;
 private String originalType;
 private String originalStatus;
+private String selectedProfileImagePath = null;
     public UserForm(java.awt.Frame parent, boolean modal) {
         super(parent, modal);
         initComponents();
@@ -72,6 +73,7 @@ private String originalStatus;
         jComboBoxType = new javax.swing.JComboBox<>();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
+        setProfileImage = new javax.swing.JLabel();
 
         javax.swing.GroupLayout jDialog1Layout = new javax.swing.GroupLayout(jDialog1.getContentPane());
         jDialog1.getContentPane().setLayout(jDialog1Layout);
@@ -87,18 +89,19 @@ private String originalStatus;
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(204, 204, 204));
+        jPanel1.setBackground(new java.awt.Color(0, 102, 102));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
-        jPanel1.add(jTextFieldfullname, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 90, 200, 30));
+        jPanel1.add(jTextFieldfullname, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 150, 170, 30));
 
         jLabelusername.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabelusername.setForeground(new java.awt.Color(255, 255, 255));
         jLabelusername.setText("Full Name:");
-        jPanel1.add(jLabelusername, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 90, -1, -1));
+        jPanel1.add(jLabelusername, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 160, -1, -1));
 
         jLabelemail.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        jLabelemail.setForeground(new java.awt.Color(51, 51, 51));
+        jLabelemail.setForeground(new java.awt.Color(255, 255, 255));
         jLabelemail.setText("Password:");
-        jPanel1.add(jLabelemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 230, -1, -1));
+        jPanel1.add(jLabelemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 290, -1, -1));
 
         add.setBackground(new java.awt.Color(255, 255, 255));
         add.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -109,43 +112,56 @@ private String originalStatus;
         add.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        jLabel.setText("ADD");
+        jLabel.setText("Add User");
         jLabel.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
                 jLabelMouseClicked(evt);
             }
         });
-        add.add(jLabel, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 10, 100, 20));
+        add.add(jLabel, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 10, 100, 20));
 
-        jPanel1.add(add, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 440, 200, 40));
-        jPanel1.add(jTextFieldemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 150, 200, 30));
+        jPanel1.add(add, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 290, 170, 40));
+        jPanel1.add(jTextFieldemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 220, 170, 30));
 
         jLabelemail1.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        jLabelemail1.setForeground(new java.awt.Color(51, 51, 51));
+        jLabelemail1.setForeground(new java.awt.Color(255, 255, 255));
         jLabelemail1.setText("Email:");
-        jPanel1.add(jLabelemail1, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 160, -1, -1));
+        jPanel1.add(jLabelemail1, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 220, -1, -1));
 
         jLabeltype1.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        jLabeltype1.setForeground(new java.awt.Color(51, 51, 51));
+        jLabeltype1.setForeground(new java.awt.Color(255, 255, 255));
         jLabeltype1.setText("Status:");
-        jPanel1.add(jLabeltype1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 290, -1, -1));
+        jPanel1.add(jLabeltype1, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 160, -1, -1));
 
         jComboBoxstatus.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "APPROVED", "PENDING", "REJECT" }));
-        jPanel1.add(jComboBoxstatus, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 280, 200, 40));
-        jPanel1.add(jTextFieldpassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 220, 200, 30));
+        jPanel1.add(jComboBoxstatus, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 150, 160, 30));
+        jPanel1.add(jTextFieldpassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 290, 170, 30));
 
         jComboBoxType.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "ADMIN", "CUSTOMER", "STAFF" }));
-        jPanel1.add(jComboBoxType, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 350, 200, 40));
+        jPanel1.add(jComboBoxType, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 220, 170, 30));
 
         jLabel1.setFont(new java.awt.Font("Tahoma", 0, 24)); // NOI18N
-        jLabel1.setText("User Form");
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 20, -1, -1));
+        jLabel1.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel1.setText("Register New User ");
+        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 80, -1, -1));
 
         jLabel2.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
         jLabel2.setText("Role:");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 370, -1, -1));
+        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 230, -1, -1));
 
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 450, 520));
+        setProfileImage.setBackground(new java.awt.Color(255, 255, 255));
+        setProfileImage.setFont(new java.awt.Font("Tahoma", 0, 14)); // NOI18N
+        setProfileImage.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/add.png"))); // NOI18N
+        setProfileImage.setOpaque(true);
+        setProfileImage.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                setProfileImageMouseClicked(evt);
+            }
+        });
+        jPanel1.add(setProfileImage, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 160, 140, 160));
+
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 860, 440));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -302,6 +318,39 @@ private void updateUser() {
     private void jLabelMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jLabelMouseClicked
         // TODO add your handling code here:
     }//GEN-LAST:event_jLabelMouseClicked
+
+    private void setProfileImageMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_setProfileImageMouseClicked
+
+       JFileChooser fileChooser = new JFileChooser();
+    fileChooser.setDialogTitle("Select Profile Picture");
+    
+    // Filter para sa mga images ra ang makita
+    fileChooser.setFileFilter(new javax.swing.filechooser.FileNameExtensionFilter(
+        "Image files", "jpg", "jpeg", "png", "gif"
+    ));
+
+    int result = fileChooser.showOpenDialog(this); // Gigamit ang 'this' imbis nga 'null'
+    
+    if (result == JFileChooser.APPROVE_OPTION) {
+        File selectedFile = fileChooser.getSelectedFile();
+        selectedProfileImagePath = selectedFile.getAbsolutePath(); // ✅ I-save ang path sa variable
+
+        // I-display ang image sa JLabel
+        ImageIcon icon = new ImageIcon(selectedProfileImagePath);
+
+        // Siguraduha nga naay sulod ang icon sa dili pa i-scale
+        if (icon.getIconWidth() > 0) {
+            Image img = icon.getImage().getScaledInstance(
+                setProfileImage.getWidth(),
+                setProfileImage.getHeight(),
+                Image.SCALE_SMOOTH
+            );
+            setProfileImage.setIcon(new ImageIcon(img));
+        } else {
+            JOptionPane.showMessageDialog(this, "Invalid image file.");
+        }
+    }
+    }//GEN-LAST:event_setProfileImageMouseClicked
 private boolean isEmailExists(String email) {
 
     String sql;
@@ -481,6 +530,7 @@ if (u_id == 0) {
     private javax.swing.JTextField jTextFieldemail;
     private javax.swing.JTextField jTextFieldfullname;
     private javax.swing.JTextField jTextFieldpassword;
+    private javax.swing.JLabel setProfileImage;
     // End of variables declaration//GEN-END:variables
 
    

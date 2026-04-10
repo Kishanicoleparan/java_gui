@@ -193,11 +193,11 @@ public class UsersProfile extends javax.swing.JFrame {
         ResultSet rs = pst.executeQuery();
 
         if (rs.next()) {
-            jTextFieldID.setText(rs.getString("u_id"));
+            jLabelID.setText(rs.getString("u_id"));
             jTextFieldfullname.setText(rs.getString("fullname"));
             jTextFieldemail.setText(rs.getString("email"));
-            jTextFieldtype.setText(rs.getString("type"));
-            jTextFieldstatus.setText(rs.getString("status"));
+            jLabeltype.setText(rs.getString("type"));
+            jLabelstatus.setText(rs.getString("status"));
 
             // ✅ LOAD PROFILE IMAGE - search for any image with user ID prefix
             File profileDir = new File("src/images/profiles");
@@ -254,15 +254,15 @@ public class UsersProfile extends javax.swing.JFrame {
         jButtondashboard = new javax.swing.JButton();
         Reservations = new javax.swing.JButton();
         jLabel8 = new javax.swing.JLabel();
-        jTextFieldID = new javax.swing.JTextField();
+        jButton1security = new javax.swing.JButton();
         jTextFieldfullname = new javax.swing.JTextField();
         jTextFieldemail = new javax.swing.JTextField();
-        jTextFieldtype = new javax.swing.JTextField();
-        jTextFieldstatus = new javax.swing.JTextField();
-        jLabel6 = new javax.swing.JLabel();
         jButtonupdateprofile = new javax.swing.JButton();
-        jPanel2 = new javax.swing.JPanel();
         jLabelTitle = new javax.swing.JLabel();
+        jLabelstatus = new javax.swing.JLabel();
+        jLabelID = new javax.swing.JLabel();
+        jLabeltype = new javax.swing.JLabel();
+        jLabel6 = new javax.swing.JLabel();
 
         jButton1.setText("jButton1");
 
@@ -273,7 +273,7 @@ public class UsersProfile extends javax.swing.JFrame {
             }
         });
 
-        jPanel3.setBackground(new java.awt.Color(102, 102, 102));
+        jPanel3.setBackground(new java.awt.Color(0, 102, 102));
         jPanel3.setForeground(new java.awt.Color(255, 255, 255));
         jPanel3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
@@ -290,32 +290,32 @@ public class UsersProfile extends javax.swing.JFrame {
                 setProfileImageMouseClicked(evt);
             }
         });
-        jPanel3.add(setProfileImage, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 70, 130, 100));
+        jPanel3.add(setProfileImage, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 140, 170, 160));
 
         jLabel2.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         jLabel2.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel2.setText("User ID:");
-        jPanel3.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 220, -1, -1));
+        jLabel2.setText("Account ID:");
+        jPanel3.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 430, -1, -1));
 
         jLabel5.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(255, 255, 255));
         jLabel5.setText("Full Name:");
-        jPanel3.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 260, -1, -1));
+        jPanel3.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 130, -1, 30));
 
         jLabel4.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(255, 255, 255));
         jLabel4.setText("Email:");
-        jPanel3.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 300, -1, -1));
+        jPanel3.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 210, -1, -1));
 
         jLabel1.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel1.setText("Type:");
-        jPanel3.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 340, -1, -1));
+        jLabel1.setText("Authorization:");
+        jPanel3.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(400, 430, -1, -1));
 
         jLabel3.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         jLabel3.setForeground(new java.awt.Color(255, 255, 255));
         jLabel3.setText("Status:");
-        jPanel3.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 390, -1, -1));
+        jPanel3.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(630, 430, -1, -1));
 
         jpanel.setBackground(new java.awt.Color(0, 0, 0));
         jpanel.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -325,7 +325,7 @@ public class UsersProfile extends javax.swing.JFrame {
         });
         jpanel.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        Packages.setBackground(new java.awt.Color(0, 153, 153));
+        Packages.setBackground(new java.awt.Color(0, 204, 204));
         Packages.setText("Packages");
         Packages.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -337,105 +337,104 @@ public class UsersProfile extends javax.swing.JFrame {
                 PackagesActionPerformed(evt);
             }
         });
-        jpanel.add(Packages, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 250, 140, -1));
+        jpanel.add(Packages, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 280, 140, -1));
 
-        profile.setBackground(new java.awt.Color(0, 153, 153));
+        profile.setBackground(new java.awt.Color(0, 204, 204));
         profile.setText("Profile");
         profile.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 profileActionPerformed(evt);
             }
         });
-        jpanel.add(profile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 340, 140, -1));
+        jpanel.add(profile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 400, 140, -1));
 
-        Logout.setBackground(new java.awt.Color(0, 153, 153));
+        Logout.setBackground(new java.awt.Color(0, 204, 204));
         Logout.setText("Logout");
         Logout.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 LogoutActionPerformed(evt);
             }
         });
-        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 400, 140, -1));
+        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 440, 140, -1));
 
-        jButtondashboard.setBackground(new java.awt.Color(0, 153, 153));
+        jButtondashboard.setBackground(new java.awt.Color(0, 204, 204));
         jButtondashboard.setText("Dashboard");
         jButtondashboard.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButtondashboardActionPerformed(evt);
             }
         });
-        jpanel.add(jButtondashboard, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 210, 140, -1));
+        jpanel.add(jButtondashboard, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 230, 140, -1));
 
-        Reservations.setBackground(new java.awt.Color(0, 153, 153));
+        Reservations.setBackground(new java.awt.Color(0, 204, 204));
         Reservations.setText("Reservations");
         Reservations.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 ReservationsActionPerformed(evt);
             }
         });
-        jpanel.add(Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 290, 140, -1));
+        jpanel.add(Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 320, 140, -1));
 
         jLabel8.setBackground(new java.awt.Color(255, 255, 255));
         jLabel8.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/redefined.png"))); // NOI18N
         jLabel8.setOpaque(true);
         jpanel.add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, -1, 150));
 
+        jButton1security.setBackground(new java.awt.Color(0, 204, 204));
+        jButton1security.setText("Security");
+        jButton1security.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1securityActionPerformed(evt);
+            }
+        });
+        jpanel.add(jButton1security, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 360, 140, -1));
+
         jPanel3.add(jpanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 230, 490));
+        jPanel3.add(jTextFieldfullname, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 130, 160, 30));
+        jPanel3.add(jTextFieldemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 200, 160, 30));
 
-        jTextFieldID.setEnabled(false);
-        jPanel3.add(jTextFieldID, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 220, 130, -1));
-        jPanel3.add(jTextFieldfullname, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 260, 130, -1));
-        jPanel3.add(jTextFieldemail, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 300, 130, -1));
-
-        jTextFieldtype.setEnabled(false);
-        jPanel3.add(jTextFieldtype, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 340, 130, -1));
-
-        jTextFieldstatus.setEnabled(false);
-        jPanel3.add(jTextFieldstatus, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 390, 130, -1));
-
-        jLabel6.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        jLabel6.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel6.setText("Profile Picture:");
-        jPanel3.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 140, -1, -1));
-
-        jButtonupdateprofile.setText("Update Profile");
+        jButtonupdateprofile.setBackground(new java.awt.Color(0, 204, 204));
+        jButtonupdateprofile.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jButtonupdateprofile.setText("Edit Profile");
         jButtonupdateprofile.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButtonupdateprofileActionPerformed(evt);
             }
         });
-        jPanel3.add(jButtonupdateprofile, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 440, 130, -1));
+        jPanel3.add(jButtonupdateprofile, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 280, 160, 30));
 
-        jLabelTitle.setBackground(new java.awt.Color(204, 204, 204));
-        jLabelTitle.setFont(new java.awt.Font("Tahoma", 0, 24)); // NOI18N
+        jLabelTitle.setBackground(new java.awt.Color(255, 255, 255));
+        jLabelTitle.setFont(new java.awt.Font("Tahoma", 0, 36)); // NOI18N
         jLabelTitle.setForeground(new java.awt.Color(255, 255, 255));
-        jLabelTitle.setText("User Profile");
-        jLabelTitle.setOpaque(true);
+        jLabelTitle.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/user.png"))); // NOI18N
+        jLabelTitle.setText("Profile");
+        jPanel3.add(jLabelTitle, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 20, 160, 30));
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                .addContainerGap(124, Short.MAX_VALUE)
-                .addComponent(jLabelTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 130, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(116, 116, 116))
-        );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jLabelTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-        );
+        jLabelstatus.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabelstatus.setForeground(new java.awt.Color(255, 255, 255));
+        jLabelstatus.setText("Status");
+        jPanel3.add(jLabelstatus, new org.netbeans.lib.awtextra.AbsoluteConstraints(690, 430, 90, -1));
 
-        jPanel3.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 0, 370, 50));
+        jLabelID.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabelID.setForeground(new java.awt.Color(255, 255, 255));
+        jLabelID.setText("ID");
+        jPanel3.add(jLabelID, new org.netbeans.lib.awtextra.AbsoluteConstraints(350, 430, 40, -1));
+
+        jLabeltype.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabeltype.setForeground(new java.awt.Color(255, 255, 255));
+        jLabeltype.setText("Type");
+        jPanel3.add(jLabeltype, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 430, 100, -1));
+
+        jLabel6.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
+        jLabel6.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel6.setText("Additional Information");
+        jPanel3.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 370, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 594, javax.swing.GroupLayout.PREFERRED_SIZE)
+            .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -561,6 +560,15 @@ public class UsersProfile extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_jButtonupdateprofileActionPerformed
 
+    private void jButton1securityActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1securityActionPerformed
+        // Open Security Settings with Password Change
+        SecuritySettings security = new SecuritySettings();
+        security.setVisible(true);
+        security.pack();
+        security.setLocationRelativeTo(null);
+        // Don't dispose current dashboard - keep it open
+    }//GEN-LAST:event_jButton1securityActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -603,6 +611,7 @@ public class UsersProfile extends javax.swing.JFrame {
     private javax.swing.JButton Reservations;
     private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
+    private javax.swing.JButton jButton1security;
     private javax.swing.JButton jButtondashboard;
     private javax.swing.JButton jButtonupdateprofile;
     private javax.swing.JLabel jLabel1;
@@ -612,15 +621,14 @@ public class UsersProfile extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel5;
     private javax.swing.JLabel jLabel6;
     private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabelID;
     private javax.swing.JLabel jLabelTitle;
+    private javax.swing.JLabel jLabelstatus;
+    private javax.swing.JLabel jLabeltype;
     private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
-    private javax.swing.JTextField jTextFieldID;
     private javax.swing.JTextField jTextFieldemail;
     private javax.swing.JTextField jTextFieldfullname;
-    private javax.swing.JTextField jTextFieldstatus;
-    private javax.swing.JTextField jTextFieldtype;
     private javax.swing.JPanel jpanel;
     private javax.swing.JButton profile;
     private javax.swing.JLabel setProfileImage;

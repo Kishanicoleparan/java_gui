@@ -201,6 +201,7 @@ public class ReservationsTable extends javax.swing.JFrame {
         jButton4Packages = new javax.swing.JButton();
         jButton5dashboard = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
+        jButton1security = new javax.swing.JButton();
         jScrollPane1 = new javax.swing.JScrollPane();
         table_reservations = new javax.swing.JTable();
         jButtonreject = new javax.swing.JButton();
@@ -217,13 +218,13 @@ public class ReservationsTable extends javax.swing.JFrame {
             }
         });
 
-        jPanel1.setBackground(new java.awt.Color(102, 102, 102));
+        jPanel1.setBackground(new java.awt.Color(0, 102, 102));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jPanel2.setBackground(new java.awt.Color(0, 0, 0));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jButton1ViewUsers.setBackground(new java.awt.Color(0, 153, 153));
+        jButton1ViewUsers.setBackground(new java.awt.Color(0, 204, 204));
         jButton1ViewUsers.setText("View Users");
         jButton1ViewUsers.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -232,25 +233,25 @@ public class ReservationsTable extends javax.swing.JFrame {
         });
         jPanel2.add(jButton1ViewUsers, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 360, 140, -1));
 
-        UserProfile.setBackground(new java.awt.Color(0, 153, 153));
+        UserProfile.setBackground(new java.awt.Color(0, 204, 204));
         UserProfile.setText("Profile");
         UserProfile.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 UserProfileActionPerformed(evt);
             }
         });
-        jPanel2.add(UserProfile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 420, 140, -1));
+        jPanel2.add(UserProfile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 440, 140, -1));
 
-        logout.setBackground(new java.awt.Color(0, 153, 153));
+        logout.setBackground(new java.awt.Color(0, 204, 204));
         logout.setText("Logout");
         logout.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 logoutActionPerformed(evt);
             }
         });
-        jPanel2.add(logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 470, 140, -1));
+        jPanel2.add(logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 480, 140, -1));
 
-        jButton3Reservations.setBackground(new java.awt.Color(0, 153, 153));
+        jButton3Reservations.setBackground(new java.awt.Color(0, 204, 204));
         jButton3Reservations.setText("Reservations");
         jButton3Reservations.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -259,7 +260,7 @@ public class ReservationsTable extends javax.swing.JFrame {
         });
         jPanel2.add(jButton3Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 310, 140, -1));
 
-        jButton4Packages.setBackground(new java.awt.Color(0, 153, 153));
+        jButton4Packages.setBackground(new java.awt.Color(0, 204, 204));
         jButton4Packages.setText("Packages");
         jButton4Packages.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -268,7 +269,7 @@ public class ReservationsTable extends javax.swing.JFrame {
         });
         jPanel2.add(jButton4Packages, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 260, 140, -1));
 
-        jButton5dashboard.setBackground(new java.awt.Color(0, 153, 153));
+        jButton5dashboard.setBackground(new java.awt.Color(0, 204, 204));
         jButton5dashboard.setText("Dashboard");
         jButton5dashboard.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -281,6 +282,15 @@ public class ReservationsTable extends javax.swing.JFrame {
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/redefined.png"))); // NOI18N
         jLabel2.setOpaque(true);
         jPanel2.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, -1, 150));
+
+        jButton1security.setBackground(new java.awt.Color(0, 204, 204));
+        jButton1security.setText("Security");
+        jButton1security.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1securityActionPerformed(evt);
+            }
+        });
+        jPanel2.add(jButton1security, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 400, 140, -1));
 
         jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 220, 540));
 
@@ -298,7 +308,7 @@ public class ReservationsTable extends javax.swing.JFrame {
 
         jButtonreject.setBackground(new java.awt.Color(0, 153, 153));
         jButtonreject.setText("Reject Reservation");
-        jPanel1.add(jButtonreject, new org.netbeans.lib.awtextra.AbsoluteConstraints(410, 80, -1, -1));
+        jPanel1.add(jButtonreject, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 80, -1, -1));
 
         jButtonapproved.setBackground(new java.awt.Color(0, 153, 153));
         jButtonapproved.setText("Approved Reservation");
@@ -316,7 +326,7 @@ public class ReservationsTable extends javax.swing.JFrame {
 
         jButtondelete.setBackground(new java.awt.Color(0, 153, 153));
         jButtondelete.setText("Delete Reservation");
-        jPanel1.add(jButtondelete, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 80, 150, -1));
+        jPanel1.add(jButtondelete, new org.netbeans.lib.awtextra.AbsoluteConstraints(600, 80, 150, -1));
 
         jTextFieldsearchbar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -341,7 +351,7 @@ public class ReservationsTable extends javax.swing.JFrame {
                 jButtonrefreshActionPerformed(evt);
             }
         });
-        jPanel1.add(jButtonrefresh, new org.netbeans.lib.awtextra.AbsoluteConstraints(740, 80, 110, -1));
+        jPanel1.add(jButtonrefresh, new org.netbeans.lib.awtextra.AbsoluteConstraints(810, 80, 110, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -356,69 +366,6 @@ public class ReservationsTable extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
-    private void jButton1ViewUsersActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ViewUsersActionPerformed
-        UsersTable utbl = new UsersTable();
-        utbl.setVisible(true);
-        utbl.pack();
-        utbl.setLocationRelativeTo(null);
-        this.dispose();
-    }//GEN-LAST:event_jButton1ViewUsersActionPerformed
-
-    private void UserProfileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_UserProfileActionPerformed
-        UsersProfile2 users = new UsersProfile2();
-        users.setVisible(true);
-        users.pack();
-        users.setLocationRelativeTo(null);
-        this.dispose();
-    }//GEN-LAST:event_UserProfileActionPerformed
-
-    private void logoutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_logoutActionPerformed
-        int choice = JOptionPane.showConfirmDialog(
-            this,
-            "Are you sure you want to logout?",
-            "Confirm Logout",
-            JOptionPane.YES_NO_OPTION,
-            JOptionPane.QUESTION_MESSAGE
-        );
-
-        if (choice == JOptionPane.YES_OPTION) {
-
-            // ✅ Clear session data
-            Session.u_id = 0;
-            Session.fullname = null;
-            Session.type = null;
-
-            // ✅ Go back to login
-            LoginForm lgf = new LoginForm();
-            lgf.setVisible(true);
-            lgf.pack();
-            lgf.setLocationRelativeTo(null);
-
-            // ✅ Close current window
-            this.dispose();
-        }
-    }//GEN-LAST:event_logoutActionPerformed
-
-    private void jButton3ReservationsActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ReservationsActionPerformed
-        ReservationsTable rf = new ReservationsTable();
-        rf.setVisible(true);
-        rf.pack();
-        rf.setLocationRelativeTo(null);
-        this.dispose();
-    }//GEN-LAST:event_jButton3ReservationsActionPerformed
-
-    private void jButton4PackagesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4PackagesActionPerformed
-        PackagesTable pg = new PackagesTable();
-        pg.setVisible(true);
-        pg.pack();
-        pg.setLocationRelativeTo(null);
-        this.dispose();
-    }//GEN-LAST:event_jButton4PackagesActionPerformed
-
-    private void jButton5dashboardActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5dashboardActionPerformed
-        // Already on dashboard
-    }//GEN-LAST:event_jButton5dashboardActionPerformed
 
     private void jButtonsearchActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonsearchActionPerformed
       searchReservation();
@@ -458,6 +405,78 @@ public class ReservationsTable extends javax.swing.JFrame {
     }
     }//GEN-LAST:event_formWindowActivated
 
+    private void jButton5dashboardActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5dashboardActionPerformed
+        // Already on dashboard
+    }//GEN-LAST:event_jButton5dashboardActionPerformed
+
+    private void jButton4PackagesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4PackagesActionPerformed
+        PackagesTable pg = new PackagesTable();
+        pg.setVisible(true);
+        pg.pack();
+        pg.setLocationRelativeTo(null);
+        this.dispose();
+    }//GEN-LAST:event_jButton4PackagesActionPerformed
+
+    private void jButton3ReservationsActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ReservationsActionPerformed
+        ReservationsTable rf = new ReservationsTable();
+        rf.setVisible(true);
+        rf.pack();
+        rf.setLocationRelativeTo(null);
+        this.dispose();
+    }//GEN-LAST:event_jButton3ReservationsActionPerformed
+
+    private void logoutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_logoutActionPerformed
+        int choice = JOptionPane.showConfirmDialog(
+            this,
+            "Are you sure you want to logout?",
+            "Confirm Logout",
+            JOptionPane.YES_NO_OPTION,
+            JOptionPane.QUESTION_MESSAGE
+        );
+
+        if (choice == JOptionPane.YES_OPTION) {
+
+            // ✅ Clear session data
+            Session.u_id = 0;
+            Session.fullname = null;
+            Session.type = null;
+
+            // ✅ Go back to login
+            LoginForm lgf = new LoginForm();
+            lgf.setVisible(true);
+            lgf.pack();
+            lgf.setLocationRelativeTo(null);
+
+            // ✅ Close current window
+            this.dispose();
+        }
+    }//GEN-LAST:event_logoutActionPerformed
+
+    private void UserProfileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_UserProfileActionPerformed
+        UsersProf2 users = new UsersProf2();
+        users.setVisible(true);
+        users.pack();
+        users.setLocationRelativeTo(null);
+        this.dispose();
+    }//GEN-LAST:event_UserProfileActionPerformed
+
+    private void jButton1ViewUsersActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ViewUsersActionPerformed
+        UsersTable utbl = new UsersTable();
+        utbl.setVisible(true);
+        utbl.pack();
+        utbl.setLocationRelativeTo(null);
+        this.dispose();
+    }//GEN-LAST:event_jButton1ViewUsersActionPerformed
+
+    private void jButton1securityActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1securityActionPerformed
+        // Open Security Settings with Password Change
+        SecuritySettings security = new SecuritySettings();
+        security.setVisible(true);
+        security.pack();
+        security.setLocationRelativeTo(null);
+        // Don't dispose current dashboard - keep it open
+    }//GEN-LAST:event_jButton1securityActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -496,6 +515,7 @@ public class ReservationsTable extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton UserProfile;
     private javax.swing.JButton jButton1ViewUsers;
+    private javax.swing.JButton jButton1security;
     private javax.swing.JButton jButton3Reservations;
     private javax.swing.JButton jButton4Packages;
     private javax.swing.JButton jButton5dashboard;

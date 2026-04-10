@@ -96,13 +96,13 @@ public class ListPackages extends javax.swing.JFrame {
         jButtondashboard = new javax.swing.JButton();
         profile = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
+        jButton1security = new javax.swing.JButton();
         jScrollPane1 = new javax.swing.JScrollPane();
         table_packages = new javax.swing.JTable();
         jButtonreserved = new javax.swing.JButton();
         jButtonviewReservation = new javax.swing.JButton();
         jButtonsearch = new javax.swing.JButton();
         jTextFieldbar = new javax.swing.JTextField();
-        jLabel1 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
 
         jMenu1.setText("jMenu1");
@@ -133,7 +133,7 @@ public class ListPackages extends javax.swing.JFrame {
         });
         jpanel.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        Packages.setBackground(new java.awt.Color(0, 153, 153));
+        Packages.setBackground(new java.awt.Color(0, 204, 204));
         Packages.setText("Packages");
         Packages.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -147,48 +147,57 @@ public class ListPackages extends javax.swing.JFrame {
         });
         jpanel.add(Packages, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 280, 140, -1));
 
-        Reservations.setBackground(new java.awt.Color(0, 153, 153));
+        Reservations.setBackground(new java.awt.Color(0, 204, 204));
         Reservations.setText("Reservations");
         Reservations.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 ReservationsActionPerformed(evt);
             }
         });
-        jpanel.add(Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 340, 140, -1));
+        jpanel.add(Reservations, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 330, 140, -1));
 
-        Logout.setBackground(new java.awt.Color(0, 153, 153));
+        Logout.setBackground(new java.awt.Color(0, 204, 204));
         Logout.setText("Logout");
         Logout.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 LogoutActionPerformed(evt);
             }
         });
-        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 450, 140, -1));
+        jpanel.add(Logout, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 460, 140, -1));
 
-        jButtondashboard.setBackground(new java.awt.Color(0, 153, 153));
+        jButtondashboard.setBackground(new java.awt.Color(0, 204, 204));
         jButtondashboard.setText("Dashboard");
         jButtondashboard.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButtondashboardActionPerformed(evt);
             }
         });
-        jpanel.add(jButtondashboard, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 220, 140, -1));
+        jpanel.add(jButtondashboard, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 230, 140, -1));
 
-        profile.setBackground(new java.awt.Color(0, 153, 153));
+        profile.setBackground(new java.awt.Color(0, 204, 204));
         profile.setText("Profile");
         profile.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 profileActionPerformed(evt);
             }
         });
-        jpanel.add(profile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 400, 140, -1));
+        jpanel.add(profile, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 420, 140, -1));
 
         jLabel2.setBackground(new java.awt.Color(255, 255, 255));
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/redefined.png"))); // NOI18N
         jLabel2.setOpaque(true);
         jpanel.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 10, -1, 150));
 
-        jPanel1.add(jpanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 230, 510));
+        jButton1security.setBackground(new java.awt.Color(0, 204, 204));
+        jButton1security.setText("Security");
+        jButton1security.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1securityActionPerformed(evt);
+            }
+        });
+        jpanel.add(jButton1security, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 380, 140, -1));
+
+        jPanel1.add(jpanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 220, 510));
 
         table_packages.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -209,7 +218,7 @@ public class ListPackages extends javax.swing.JFrame {
                 jButtonreservedActionPerformed(evt);
             }
         });
-        jPanel1.add(jButtonreserved, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 70, -1, -1));
+        jPanel1.add(jButtonreserved, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 80, -1, -1));
 
         jButtonviewReservation.setBackground(new java.awt.Color(0, 204, 204));
         jButtonviewReservation.setText("View Reservations");
@@ -218,7 +227,7 @@ public class ListPackages extends javax.swing.JFrame {
                 jButtonviewReservationActionPerformed(evt);
             }
         });
-        jPanel1.add(jButtonviewReservation, new org.netbeans.lib.awtextra.AbsoluteConstraints(360, 70, 130, -1));
+        jPanel1.add(jButtonviewReservation, new org.netbeans.lib.awtextra.AbsoluteConstraints(360, 80, 130, -1));
 
         jButtonsearch.setBackground(new java.awt.Color(0, 204, 204));
         jButtonsearch.setText("Search");
@@ -230,9 +239,6 @@ public class ListPackages extends javax.swing.JFrame {
         jPanel1.add(jButtonsearch, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 20, -1, -1));
         jPanel1.add(jTextFieldbar, new org.netbeans.lib.awtextra.AbsoluteConstraints(480, 20, 180, -1));
 
-        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/refresh-page-option (1).png"))); // NOI18N
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 20, -1, -1));
-
         jButton1.setBackground(new java.awt.Color(0, 204, 204));
         jButton1.setText("Refresh");
         jButton1.addActionListener(new java.awt.event.ActionListener() {
@@ -240,7 +246,7 @@ public class ListPackages extends javax.swing.JFrame {
                 jButton1ActionPerformed(evt);
             }
         });
-        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 70, 90, -1));
+        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 80, 90, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -393,6 +399,15 @@ rf.setVisible(true);
         displayPackage();
     }//GEN-LAST:event_jButton1ActionPerformed
 
+    private void jButton1securityActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1securityActionPerformed
+        // Open Security Settings with Password Change
+        SecuritySettings security = new SecuritySettings();
+        security.setVisible(true);
+        security.pack();
+        security.setLocationRelativeTo(null);
+        // Don't dispose current dashboard - keep it open
+    }//GEN-LAST:event_jButton1securityActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -433,11 +448,11 @@ rf.setVisible(true);
     private javax.swing.JButton Packages;
     private javax.swing.JButton Reservations;
     private javax.swing.JButton jButton1;
+    private javax.swing.JButton jButton1security;
     private javax.swing.JButton jButtondashboard;
     private javax.swing.JButton jButtonreserved;
     private javax.swing.JButton jButtonsearch;
     private javax.swing.JButton jButtonviewReservation;
-    private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JMenu jMenu1;
     private javax.swing.JMenuItem jMenuItem1;
